@@ -1,0 +1,22 @@
+<header>
+    <h1>{{title}}</h1>
+</header>
+
+<div id="form">
+    <input id="text" placeholder="Add an item…" />
+    <button id="upload_widget">Upload Image</button>
+    <button id="add-item-button">Add</button>
+</div>
+
+<div class="toolbar">
+    <button id="sort">Sort A–Z</button>
+    <button id="clear">Clear All</button>
+</div>
+
+<ul id="list">
+    {{#each todoItems}}
+        <li>{{this}}</li>
+    {{/each}}
+</ul>
+
+<script src="javascripts/script.js"></script>
